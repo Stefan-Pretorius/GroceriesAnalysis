@@ -1,0 +1,14 @@
+{
+  "name": "groceries-compare",
+  "version": "1.0.0",
+  "description": "Parse Woolworths e-receipts, track grocery price trends, and report % changes over time.",
+  "type": "module",
+  "main": "src/ingest.js",
+  "scripts": {
+    "ingest": "node src/ingest.js",
+    "report": "node src/report.js"
+  },
+  "dependencies": {
+    "pdf-parse": "^2.4.5"
+  }
+}
